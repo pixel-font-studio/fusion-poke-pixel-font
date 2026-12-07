@@ -8,7 +8,7 @@
 
 设计上用于替换游戏的默认字体，以提供更好的显示效果。字符范围覆盖泛拉丁与泛中日韩文字，可用于游戏的大部分多语言场景。
 
-本项目构建修改自 [「缝合像素字体」](https://github.com/TakWolf/fusion-pixel-font) 项目，并以 [「无限融合2：丰缘 / Infinite Fusion 2: Hoenn」](https://github.com/infinitefusion/infinitefusion-hoenn-public) 作为适配目标。
+本项目的构建程序修改自 [「缝合像素字体」](https://github.com/TakWolf/fusion-pixel-font) 项目，并以 [「无限融合2：丰缘 / Infinite Fusion 2: Hoenn」](https://github.com/infinitefusion/infinitefusion-hoenn-public) 作为适配目标。
 
 由于衍生自「Fusion Pixel Font」字体，因此字体名中带有「Fusion」单词。这只是一个巧合，和游戏名中的「Fusion」没有直接关系。
 
@@ -60,7 +60,7 @@
 
 [点击此链接](https://github.com/pixel-font-studio/fusion-poke-pixel-font/releases) 下载最新版本。
 
-将压缩包所有字体，复制到 `游戏/Fonts/` 文件夹中。
+解压后，将所有 `.ttf` 文件复制到 `游戏/Fonts/` 文件夹中。
 
 使用文本编辑器打开 `游戏/Data/Scripts/007_Objects and windows/002_MessageConfig.rb`，找到并修改如下部分：
 
@@ -69,11 +69,11 @@ module MessageConfig
 
     # Other configs...
 
-    FONT_NAME               = "Fusion Poke Pixel Normal zh_hans"
+    FONT_NAME               = "Fusion Poke Pixel Normal zh-Hans"
     FONT_SIZE               = 29
-    NARROW_FONT_NAME        = "Fusion Poke Pixel Narrow zh_hans"
+    NARROW_FONT_NAME        = "Fusion Poke Pixel Narrow zh-Hans"
     NARROW_FONT_SIZE        = 29
-    SMALL_FONT_NAME         = "Fusion Poke Pixel Small zh_hans"
+    SMALL_FONT_NAME         = "Fusion Poke Pixel Small zh-Hans"
     SMALL_FONT_SIZE         = 25
 
     # Other configs...
