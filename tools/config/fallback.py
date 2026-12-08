@@ -13,7 +13,7 @@ class FallbackConfig:
             font_size = config_data['font-size']
             dir_from = config_data['dir-from']
             glyph_scope = config_data['glyph-scope']
-            flavors = config_data.get('flavors', None)
+            flavors = config_data.get('flavors')
             fallback_configs.append(FallbackConfig(
                 font_size,
                 dir_from,
