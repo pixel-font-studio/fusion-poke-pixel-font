@@ -52,7 +52,7 @@ def apply_fallbacks(fallback_configs: Sequence[FallbackConfig]) -> None:
     for fallback_config in fallback_configs:
         dir_from = paths.DUMP_DIR.joinpath(str(fallback_config.font_size), fallback_config.dir_from)
         assert dir_from.is_dir(), f'dump dir not exist: {str(dir_from)!r}'
-        logger.info("Fallback glyphs: '{}' '{}' {!r}", fallback_config.glyph_scope, fallback_config.flavors, str(dir_from))
+        logger.info('Fallback glyphs: {!r} {!r} {!r}', fallback_config.glyph_scope, fallback_config.flavors, str(dir_from))
 
         context_key = fallback_config.font_size, fallback_config.glyph_scope
         if context_key in contexts:
@@ -112,4 +112,4 @@ def apply_fallbacks(fallback_configs: Sequence[FallbackConfig]) -> None:
 
                 file_path = file_dir.joinpath(file_name)
                 bitmap.save_png(file_path)
-        logger.info("Fallback context: {} '{}'", font_size, glyph_scope)
+        logger.info('Fallback context: {} {!r}', font_size, glyph_scope)
